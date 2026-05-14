@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bob FAQ - よくある質問</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <a href="https://www.ibm.com/products/bob" target="_blank" rel="noopener noreferrer" class="logo-link">
+                        <img src="bob.svg" alt="Bob Logo" class="bob-logo">
+                    </a>
+                    <div class="title-section">
+                        <h1>Bob FAQ</h1>
+                        <p class="subtitle">よくある質問</p>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" aria-label="テーマ切り替え">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 一般 -->
+        <section class="faq-section">
+            <h2>一般</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobとは何ですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobは、コードの記述、既存コードのリファクタリング、さまざまなタスクの完了を支援するAI搭載のコーディングコンパニオンです。Bobの機能は、カスタムモードや指示によって拡張できます。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobはどのように動作しますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobは大規模言語モデル（LLM）を使用して、あなたのリクエストを理解し、それをアクションに変換します。Bobは以下のことができます：</p>
+                    <ul>
+                        <li>プロジェクト内のファイルの読み書き</li>
+                        <li>ターミナルでのコマンド実行</li>
+                        <li>インターネットの閲覧（有効な場合）</li>
+                        <li>Model Context Protocol（MCP）を介した外部ツールの使用</li>
+                    </ul>
+                    <p>チャットインターフェースを通じてBobとやり取りし、指示を提供し、提案されたアクションをレビュー/承認します。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobは何ができますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobは、以下を含むさまざまなコーディングタスクを支援できます：</p>
+                    <ul>
+                        <li>自然言語の説明からコードを生成</li>
+                        <li>既存コードのリファクタリング</li>
+                        <li>バグの修正</li>
+                        <li>ドキュメントの作成</li>
+                        <li>コードの説明</li>
+                        <li>コードベースに関する質問への回答</li>
+                        <li>反復的なタスクの自動化</li>
+                        <li>新しいファイルやプロジェクトの作成</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobで処理してはいけないデータ型はありますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>以下のデータ型はBobで処理しないでください：</p>
+                    <ul>
+                        <li>SPI（機密個人情報）</li>
+                        <li>個人健康情報（PHI）</li>
+                        <li>輸出規制対象（ITAR、APPなど）</li>
+                        <li>規制対象の金融データ（銀行番号、PAN、非公開の金融データ）</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobを使用するリスクは何ですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobは強力なツールであり、責任を持って使用することが重要です。以下の点に注意してください：</p>
+                    <ul>
+                        <li><strong>Bobは間違いを犯す可能性があります。</strong>承認する前に、Bobが提案した変更を常に慎重にレビューしてください。</li>
+                        <li><strong>Bobはコマンドを実行できます。</strong>特に自動承認を使用している場合は、Bobにコマンドの実行を依頼する際は注意してください。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 使い方 -->
+        <section class="faq-section">
+            <h2>使い方</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>新しいタスクを開始するにはどうすればよいですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobパネルを開き、チャットボックスにタスクを入力します。Bobに何をしてほしいかを明確かつ具体的に伝えてください。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>モードを切り替えるにはどうすればよいですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>チャット入力エリアのドロップダウンメニューを使用して別のモードを選択するか、<code>/</code>コマンドを使用して特定のモードに切り替えます。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>ツールとは何ですか？どのように使用しますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>ツールは、Bobがシステムとやり取りする方法です。Bobは、タスクを完了するために適切なツールを自動的に選択して使用します。ツールを直接呼び出す必要はありません。各ツールの使用を承認または拒否するよう求められます。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>コンテキストメンションとは何ですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>コンテキストメンションは、ファイル、フォルダ、問題など、プロジェクトに関する特定の情報をBobに提供する方法です。<code>@</code>記号の後に言及したい項目を続けます（例：<code>@/src/file.ts</code>、<code>@problems</code>）。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobはターミナルでコマンドを実行できますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>はい、Bobはコマンドを実行できます。コマンドの自動承認を有効にしていない限り、各コマンドの承認を求められます。コマンドの自動承認には十分注意してください。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobにフィードバックを提供するにはどうすればよいですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Bobが提案したアクションを承認または拒否することでフィードバックを提供できます。フィードバックフィールドを使用して追加のフィードバックを提供することもできます。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobの動作をカスタマイズできますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>はい、Bobはいくつかの方法でカスタマイズできます：</p>
+                    <ul>
+                        <li><strong>カスタム指示：</strong>すべてのモードに適用される一般的な指示、またはモード固有の指示を提供します。</li>
+                        <li><strong>カスタムモード：</strong>カスタマイズされたプロンプトといくつかのツール権限を持つ独自のモードを作成します。</li>
+                        <li><strong>Bobルール：</strong>プロジェクトのルートにある<code>.bob/rules/</code>フォルダにMarkdownルールファイルを作成して、追加のガイドラインを提供します。</li>
+                        <li><strong>設定：</strong>自動承認、差分編集など、さまざまな設定を調整します。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobには自動承認設定がありますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>はい、Bobには有効にするとアクションを自動的に承認するいくつかの設定があります。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 高度な機能 -->
+        <section class="faq-section">
+            <h2>高度な機能</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>MCP（Model Context Protocol）とは何ですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>MCPは、Bobが外部サーバーと通信できるようにするプロトコルで、カスタムツールやリソースで機能を拡張します。</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>独自のMCPサーバーを作成できますか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>はい、独自のMCPサーバーを作成して、Bobにカスタム機能を追加できます。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- トラブルシューティング -->
+        <section class="faq-section">
+            <h2>トラブルシューティング</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobが応答しません。どうすればよいですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>APIキーが正しく、有効期限が切れていないことを確認してください。</li>
+                        <li>インターネット接続を確認してください。</li>
+                        <li>VS Codeを再起動してみてください。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bobが意図しない変更を行いました。元に戻すにはどうすればよいですか？</span>
+                    <span class="icon">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <p>BobはVS Codeの組み込みファイル編集機能を使用します。標準の「元に戻す」コマンド（Ctrl/Cmd + Z）を使用して変更を元に戻すことができます。チェックポイントを使用してファイルに加えられた変更を元に戻すこともできます。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bob FAQ. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
